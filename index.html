@@ -1,0 +1,601 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | แฟ้มสะสมผลงาน</title>
+
+    <!-- ฟอนต์ภาษาไทย -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="nav-container">
+
+        <!-- ชื่อแบรนด์ของเว็บไซต์ -->
+        <a href="#home" class="logo">
+            BOY<span>.</span>PORTFOLIO
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="เปิดเมนู" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="active">หน้าแรก</a>
+            <a href="#about">ประวัติส่วนตัว</a>
+            <a href="#skills">ความสามารถ</a>
+            <a href="#projects">ผลงาน</a>
+            <a href="#videos">วิดีโอ</a>
+            <a href="#contact">ติดต่อ</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle"
+                aria-label="สลับธีม">
+            ☀
+        </button>
+
+    </div>
+</header>
+
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+
+    <div class="hero-container">
+
+        <div class="hero-text">
+
+            <div class="welcome">
+                <span class="status-dot"></span>
+                ยินดีต้อนรับสู่พื้นที่แนะนำตัวของผม
+            </div>
+
+            <h1>
+                ชื่อ<br>
+                [นาย อาทิตย์ นาหม่อง]</span>
+            </h1>
+
+            <h2>
+                นักศึกษา | ผู้สนใจด้านเทคโนโลยี
+            </h2>
+
+            <p>
+                ผมเป็นคนที่ชื่นชอบการเรียนรู้สิ่งใหม่ ๆ
+                สนใจด้านเทคโนโลยี คอมพิวเตอร์ และการสร้างสรรค์ผลงาน
+                เว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำตัว
+                รวบรวมทักษะ และนำเสนอผลงานของผม
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    ชมผลงานของผม <span>↗</span>
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    ติดต่อผม
+                </a>
+            </div>
+
+            <div class="social-links">
+                <!-- เปลี่ยน URL เป็นบัญชีจริงของตัวเอง -->
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Instagram">ig</a>
+                <a href="#" aria-label="GitHub">gh</a>
+            </div>
+
+        </div>
+
+        <div class="hero-image-wrap">
+
+            <div class="image-decoration"></div>
+
+            <!-- ใส่รูปตัวเองที่ images/profile.jpg -->
+            <img src="image"
+                 alt="รูปโปรไฟล์ของฉัน"
+                 class="profile-image">
+
+            <div class="image-caption">
+                <span>MY PROFILE</span>
+                <span>01 / 01</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>เลื่อนลงเพื่อทำความรู้จักกับผม</span>
+        <span class="scroll-arrow">↓</span>
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">01 — ABOUT ME</span>
+            <h2>ประวัติส่วนตัว</h2>
+            <p>เรื่องราว ความสนใจ และข้อมูลเบื้องต้นเกี่ยวกับผม</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <div class="about-icon">✦</div>
+
+                <h3>รู้จักผมให้มากขึ้น</h3>
+
+                <p>
+                    สวัสดีครับ ผมชื่อ [อาทิตย์ นาหม่อง]
+                    ปัจจุบันกำลังศึกษาอยู่ที่ [เทคโนโลยีพายัพและบริหารธุรกิจ]
+                    ผมมีความสนใจกับแมวหรือชื่นชอบแมว
+                </p>
+
+                <p>
+                    ผมเชื่อว่าการเรียนรู้และการลงมือทำจริง
+                    เป็นสิ่งสำคัญในการพัฒนาตัวเอง
+                    จึงพยายามฝึกฝนและสร้างผลงานใหม่ ๆ อยู่เสมอ
+                </p>
+            </div>
+
+            <div class="about-details">
+
+                <h3>ข้อมูลของผม</h3>
+
+                <div class="detail-row">
+                    <span>ชื่อ-นามสกุล</span>
+                    <strong>[นาย อาทิตย์ นาหม่อง]</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>ชื่อเล่น</span>
+                    <strong>[บอย]</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>สถานศึกษา</span>
+                    <strong>[เทคโนโลยีพายัพและบริหารธุรกิจ]</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>สาขาวิชา</span>
+                    <strong>[เทคโนโลยีสารสนเทศ]</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>ความสนใจ</span>
+                    <strong>เทคโนโลยีและคอมพิวเตอร์</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SKILLS ================= -->
+<section class="section section-alt" id="skills">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">02 — MY ABILITIES</span>
+            <h2>ทักษะและความสามารถ</h2>
+            <p>ความสามารถและเครื่องมือที่ผมมีประสบการณ์ใช้งาน</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="skill-number">01</div>
+                <h3>HTML</h3>
+                <p>การสร้างโครงสร้างเว็บไซต์</p>
+                <div class="skill-progress">
+                    <span style="width:80%"></span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-number">02</div>
+                <h3>CSS</h3>
+                <p>การตกแต่งและออกแบบเว็บไซต์</p>
+                <div class="skill-progress">
+                    <span style="width:75%"></span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-number">03</div>
+                <h3>JavaScript</h3>
+                <p>การเพิ่มลูกเล่นให้เว็บไซต์</p>
+                <div class="skill-progress">
+                    <span style="width:50%"></span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-number">04</div>
+                <h3>Canva</h3>
+                <p>การออกแบบกราฟิกและสื่อ</p>
+                <div class="skill-progress">
+                    <span style="width:85%"></span>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="skill-note">
+            * ระดับทักษะเป็นข้อมูลตัวอย่าง สามารถปรับให้ตรงกับความสามารถจริงได้
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">03 — MY WORK</span>
+            <h2>ผลงานของผม</h2>
+            <p>รวบรวมผลงานที่ได้ลงมือทำและพัฒนาขึ้น</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- ผลงาน 1 -->
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/project1.jpg" alt="ผลงานที่ 1">
+                    <span class="project-index">01</span>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">WEB DESIGN</span>
+                    <h3>เว็บไซต์แนะนำตัว</h3>
+                    <p>เว็บไซต์สำหรับนำเสนอประวัติและข้อมูลส่วนตัว</p>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ผลงาน 2 -->
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/project2.jpg" alt="ผลงานที่ 2">
+                    <span class="project-index">02</span>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">GRAPHIC DESIGN</span>
+                    <h3>งานออกแบบกราฟิก</h3>
+                    <p>ผลงานการออกแบบภาพและสื่อประชาสัมพันธ์</p>
+                    <div class="project-tags">
+                        <span>CANVA</span><span>DESIGN</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ผลงาน 3 -->
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/project3.jpg" alt="ผลงานที่ 3">
+                    <span class="project-index">03</span>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">DEVELOPMENT</span>
+                    <h3>โปรเจกต์เว็บไซต์</h3>
+                    <p>การทดลองสร้างเว็บไซต์และพัฒนาระบบ</p>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ผลงาน 4 -->
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/project4.jpg" alt="ผลงานที่ 4">
+                    <span class="project-index">04</span>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">PROJECT</span>
+                    <h3>[ชื่อผลงานที่ 4]</h3>
+                    <p>[เขียนรายละเอียดเกี่ยวกับผลงาน]</p>
+                    <div class="project-tags">
+                        <span>[เครื่องมือ]</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ผลงาน 5 -->
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/project5.jpg" alt="ผลงานที่ 5">
+                    <span class="project-index">05</span>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">PROJECT</span>
+                    <h3>[ชื่อผลงานที่ 5]</h3>
+                    <p>[เขียนรายละเอียดเกี่ยวกับผลงาน]</p>
+                    <div class="project-tags">
+                        <span>[เครื่องมือ]</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ผลงาน 6 -->
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/project6.jpg" alt="ผลงานที่ 6">
+                    <span class="project-index">06</span>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">PROJECT</span>
+                    <h3>[ชื่อผลงานที่ 6]</h3>
+                    <p>[เขียนรายละเอียดเกี่ยวกับผลงาน]</p>
+                    <div class="project-tags">
+                        <span>[เครื่องมือ]</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= VIDEOS ================= -->
+<section class="section section-alt" id="videos">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">04 — MY VIDEOS</span>
+            <h2>วิดีโอและสื่อผลงาน</h2>
+            <p>พื้นที่รวบรวมวิดีโอและผลงานมัลติมีเดีย</p>
+        </div>
+
+        <div class="video-grid">
+
+            <!-- เปลี่ยนลิงก์ href เป็นลิงก์วิดีโอจริง -->
+            <a href="#" target="_blank" class="video-card">
+
+                <div class="video-image">
+                    <img src="images/video1.jpg" alt="วิดีโอที่ 1">
+                    <span class="play-button">▶</span>
+                </div>
+
+                <div class="video-info">
+                    <h3>[ชื่อวิดีโอที่ 1]</h3>
+                    <p>[รายละเอียดวิดีโอ]</p>
+                </div>
+
+            </a>
+
+            <a href="#" target="_blank" class="video-card">
+
+                <div class="video-image">
+                    <img src="images/video2.jpg" alt="วิดีโอที่ 2">
+                    <span class="play-button">▶</span>
+                </div>
+
+                <div class="video-info">
+                    <h3>[ชื่อวิดีโอที่ 2]</h3>
+                    <p>[รายละเอียดวิดีโอ]</p>
+                </div>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">05 — CONTACT</span>
+            <h2>ช่องทางติดต่อ</h2>
+            <p>สามารถติดต่อและติดตามผลงานของผมได้ที่นี่</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-content">
+
+                <h3>ขอบคุณที่เข้ามาเยี่ยมชม</h3>
+
+                <p>
+                    หากต้องการสอบถามข้อมูลเพิ่มเติม
+                    หรือพูดคุยเกี่ยวกับผลงาน
+                    สามารถติดต่อผ่านช่องทางต่าง ๆ ได้เลยครับ
+                </p>
+
+                <div class="contact-item">
+                    <span>✉</span>
+                    <div>
+                        <small>อีเมล</small>
+                        <strong>[อีเมลของคุณ]</strong>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>f</span>
+                    <div>
+                        <small>Facebook</small>
+                        <strong>[ชื่อบัญชี Facebook]</strong>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>◎</span>
+                    <div>
+                        <small>Instagram</small>
+                        <strong>[ชื่อบัญชี Instagram]</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ฟอร์มตัวอย่าง ต้องตั้งค่าอีเมลจริงก่อนใช้ -->
+            <form class="contact-form"
+                  action="mailto:your@email.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <label for="name">ชื่อผู้ติดต่อ</label>
+                <input id="name" type="text" name="name"
+                       placeholder="กรอกชื่อของคุณ" required>
+
+                <label for="email">อีเมล</label>
+                <input id="email" type="email" name="email"
+                       placeholder="กรอกอีเมลของคุณ" required>
+
+                <label for="message">ข้อความ</label>
+                <textarea id="message" name="message"
+                          placeholder="เขียนข้อความที่ต้องการส่ง..."
+                          required></textarea>
+
+                <button type="submit" class="btn btn-primary">
+                    ส่งข้อความ ↗
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="container footer-inner">
+
+        <a href="#home" class="logo">
+            BOY<span>.</span>PORTFOLIO
+        </a>
+
+        <p>สร้างสรรค์ เรียนรู้ และพัฒนาตัวเองอยู่เสมอ</p>
+
+        <a href="#home" class="back-top">
+            กลับขึ้นด้านบน ↑
+        </a>
+
+    </div>
+
+</footer>
+
+
+<!-- ปุ่มกลับขึ้นด้านบน -->
+<button id="scrollTop" class="scroll-top"
+        aria-label="กลับขึ้นด้านบน">
+    ↑
+</button>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+
+// เมนูมือถือ
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("show");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+});
+
+// ปิดเมนูเมื่อเลือกหัวข้อ
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuToggle.setAttribute("aria-expanded", "false");
+    });
+});
+
+// สลับธีม
+const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", () => {
+    document.body.classList.toggle("light-mode");
+
+    const lightMode = document.body.classList.contains("light-mode");
+    themeToggle.textContent = lightMode ? "☾" : "☀";
+});
+
+// ปุ่มกลับขึ้นด้านบน
+const scrollTopButton = document.getElementById("scrollTop");
+
+window.addEventListener("scroll", () => {
+    scrollTopButton.classList.toggle("visible", window.scrollY > 400);
+});
+
+scrollTopButton.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+// ไฮไลต์เมนูตามส่วนที่กำลังเปิด
+const sections = document.querySelectorAll("main section");
+const navItems = document.querySelectorAll(".nav-links a");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            navItems.forEach(link => {
+                link.classList.toggle(
+                    "active",
+                    link.getAttribute("href") === "#" + entry.target.id
+                );
+            });
+        }
+    });
+}, {
+    rootMargin: "-25% 0px -60% 0px"
+});
+
+sections.forEach(section => observer.observe(section));
+
+</script>
+
+</body>
+</html>
